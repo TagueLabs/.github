@@ -1,7 +1,3 @@
-<img src="https://raw.githubusercontent.com/TagueLabs/.github/main/profile/tague-labs.png" alt="Tague Labs" width="76">
-
-Open-source tools for MuleSoft developers and integration architects, by [Michael Tague](https://www.michaeltague.com/).
-
 ## [Code Flow for Anypoint Studio](https://github.com/TagueLabs/code-flow-studio)
 
 Read and edit a Mule flow one line at a time. Switch back to Message Flow for the canvas.
@@ -12,4 +8,4 @@ Read and edit a Mule flow one line at a time. Switch back to Message Flow for th
 
 Development preview · [Report a bug](https://github.com/TagueLabs/code-flow-studio/issues) · [Ask a question](https://github.com/TagueLabs/code-flow-studio/discussions)
 
-[TagueLabs.com](https://taguelabs.com/) · [Release signing keys](https://github.com/TagueLabs/signing-keys)
+By [Michael Tague](https://www.michaeltague.com/) · [TagueLabs.com](https://taguelabs.com/) · [Release signing keys](https://github.com/TagueLabs/signing-keys)
